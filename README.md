@@ -12,12 +12,12 @@
   </a>&nbsp;&nbsp;&nbsp;
   <a href="https://simplequbits.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/simple-qubits-dark.svg" />
-      <img src="./assets/simple-qubits-light.svg" width="147" height="30" alt="Simple Qubits" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/simple-qubits-mark-dark.svg" />
+      <img src="./assets/simple-qubits-mark-light.svg" width="48" height="30" alt="Simple Qubits" />
     </picture>
   </a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:sofiamg0614@gmail.com">
-    <img src="./assets/email.svg" width="30" height="30" alt="Email" />
+    <img src="./assets/gmail.png" width="30" height="30" alt="Gmail" />
   </a>
 </div>
 
