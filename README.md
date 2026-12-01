@@ -1,20 +1,23 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Sofía Muñiz Garzón — Mathematical Engineering, Quant Finance & Quantum Computing — Madrid" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
+    <img alt="Sofía Muñiz Garzón — Mathematical Engineering, Quant Finance & Quantum Computing — Madrid" src="./assets/profile-banner-dark.svg" width="100%" />
   </picture>
 
   <br />
 
   <a href="https://www.linkedin.com/in/sof%C3%ADa-mu%C3%B1iz-garz%C3%B3n/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    <img src="./assets/linkedin.png" width="26" height="26" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://simplequbits.com">
-    <img src="https://img.shields.io/badge/Simple_Qubits-6D28D9?style=for-the-badge&logo=qiskit&logoColor=white" alt="Simple Qubits" />
-  </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/simple-qubits-dark.svg" />
+      <img src="./assets/simple-qubits-light.svg" width="147" height="30" alt="Simple Qubits" />
+    </picture>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:sofiamg0614@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="./assets/email.svg" width="30" height="30" alt="Email" />
   </a>
 </div>
 
