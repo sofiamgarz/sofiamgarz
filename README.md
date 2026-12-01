@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Sofía Muñiz Garzón — Mathematical Engineering, Quant Finance & Quantum Computing" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Sofía Muñiz Garzón — Mathematical Engineering, Quant Finance & Quantum Computing — Madrid" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 
   <br />
@@ -16,7 +16,6 @@
   <a href="mailto:sofiamg0614@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Madrid-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
 </div>
 
 ---
