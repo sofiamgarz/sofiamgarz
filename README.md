@@ -64,48 +64,48 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator"><img width="392" src="./assets/portfolio/saas-leverage.webp" alt="Median net leverage and the 10th to 90th percentile range by quarter" /></a>
+      <a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/saas-leverage-dark.webp" /><img width="392" src="./assets/portfolio/saas-leverage-light.webp" alt="Five hundred simulated net debt to EBITDA paths over 20 quarters, with the 12 that breach a covenant highlighted" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator">SaaS M&amp;A and leverage simulator</a></strong><br />
       Models subscriber retention, debt repayment and covenant risk across 500 simulated acquisitions.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/lob-options-pricer"><img width="392" src="./assets/portfolio/order-book.webp" alt="Batch Black–Scholes pricing benchmark comparing C11 with Python" /></a>
+      <a href="https://github.com/sofiamgarz/lob-options-pricer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/order-book-dark.webp" /><img width="392" src="./assets/portfolio/order-book-light.webp" alt="Cumulative bid and ask depth after 3,000 benchmark orders, with a 41-tick spread between them" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/lob-options-pricer">Limit order book and options pricer</a></strong><br />
       Matches orders by price and time priority in C11 and exposes options pricing through Python bindings.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/qaoa-portfolio-optimization"><img width="392" src="./assets/portfolio/qaoa.webp" alt="CNOT gate counts for one- and two-layer circuits at four to ten qubits" /></a>
+      <a href="https://github.com/sofiamgarz/qaoa-portfolio-optimization"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/qaoa-dark.webp" /><img width="392" src="./assets/portfolio/qaoa-light.webp" alt="A five-qubit QAOA circuit: Hadamards, ten ZZ cost gates and an Rx mixer before measurement" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/qaoa-portfolio-optimization">QAOA portfolio optimization</a></strong><br />
       Benchmarks Qiskit circuits against classical portfolio solvers on synthetic returns.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/simple-qubits-bloch-lab"><img width="392" src="./assets/portfolio/bloch-sphere.webp" alt="A pure-state Bloch vector reaches the sphere while a qubit in a Bell pair sits at the center" /></a>
+      <a href="https://github.com/sofiamgarz/simple-qubits-bloch-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/bloch-sphere-dark.webp" /><img width="392" src="./assets/portfolio/bloch-sphere-light.webp" alt="Two Bloch spheres: a pure state reaches the surface, one qubit of a Bell pair sits at the center" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/simple-qubits-bloch-lab">Simple Qubits Bloch sphere lab</a></strong><br />
       Build circuits of up to four qubits and inspect entanglement through Bloch vectors, purity and entropy.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/sde-financial-pde-solver"><img width="392" src="./assets/portfolio/financial-pde.webp" alt="Crank–Nicolson pricing error decreases with finer grid resolution" /></a>
+      <a href="https://github.com/sofiamgarz/sde-financial-pde-solver"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/financial-pde-dark.webp" /><img width="392" src="./assets/portfolio/financial-pde-light.webp" alt="American put value surface over spot price and time to maturity, with the payoff at expiry in front" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/sde-financial-pde-solver">Financial PDE and SDE solvers</a></strong><br />
       Prices European and American options and checks numerical convergence against analytical results.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/stat-arb-kalman-backtester"><img width="392" src="./assets/portfolio/kalman.webp" alt="Simulated drawdown is 32.73% for static OLS and 10.43% for the online Kalman filter" /></a>
+      <a href="https://github.com/sofiamgarz/stat-arb-kalman-backtester"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/kalman-dark.webp" /><img width="392" src="./assets/portfolio/kalman-light.webp" alt="The Kalman hedge ratio tracks the true beta through a regime shift while the static OLS estimate stays flat" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/stat-arb-kalman-backtester">Kalman pairs-trading backtester</a></strong><br />
       Compares a fixed hedge ratio with an online Kalman estimate during a simulated regime shift.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/fin-nlp-ml-pipeline"><img width="392" src="./assets/portfolio/financial-nlp.webp" alt="Pipeline from synthetic headlines through a TF–IDF model to a walk-forward backtest" /></a>
+      <a href="https://github.com/sofiamgarz/fin-nlp-ml-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/financial-nlp-dark.webp" /><img width="392" src="./assets/portfolio/financial-nlp-light.webp" alt="Five synthetic headlines with their sentiment labels and next-day returns" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/fin-nlp-ml-pipeline">Financial news sentiment pipeline</a></strong><br />
       Trains a sentiment model on synthetic headlines and evaluates a trading signal with transaction costs.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/ising-annealing-optimizer"><img width="392" src="./assets/portfolio/ising.webp" alt="Simulated specific heat peaks near the theoretical critical temperature" /></a>
+      <a href="https://github.com/sofiamgarz/ising-annealing-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/ising-dark.webp" /><img width="392" src="./assets/portfolio/ising-light.webp" alt="A 98 by 42 Ising spin lattice at the critical temperature, showing clusters at every scale" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/ising-annealing-optimizer">Ising and simulated annealing optimizer</a></strong><br />
       Estimates the 2D Ising phase transition and compares cooling schedules for Max-Cut and number partitioning.
     </td>
@@ -117,36 +117,36 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/Proyecto-Final-BiciMAD"><img width="392" src="./assets/portfolio/bicimad.webp" alt="Observed hourly biciMAD trips and neural network predictions during a held-out week" /></a>
+      <a href="https://github.com/sofiamgarz/Proyecto-Final-BiciMAD"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/bicimad-dark.webp" /><img width="392" src="./assets/portfolio/bicimad-light.webp" alt="Weekday biciMAD trips by hour drawn as wheel spokes, with the MLP prediction traced around them" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/Proyecto-Final-BiciMAD">biciMAD demand forecasting</a></strong><br />
       Forecasts hourly bike-share trips using EMT Madrid’s 2022 data and compares an MLP, Ridge regression and historical baselines.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/Proyecto-Integrador-I"><img width="392" src="./assets/portfolio/integrador.webp" alt="Notebook charts showing PCA explained variance and the K-means elbow curve" /></a>
+      <a href="https://github.com/sofiamgarz/Proyecto-Integrador-I"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/integrador-dark.webp" /><img width="392" src="./assets/portfolio/integrador-light.webp" alt="371 municipalities on the first two principal components, with one K-means cluster highlighted" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/Proyecto-Integrador-I">Proyecto Integrador I</a></strong><br />
       Explores socioeconomic data with principal component analysis and K-means in Python and MATLAB.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/dynamic-programming-programming-assignment"><img width="392" src="./assets/portfolio/matrix-chain.webp" alt="Grouping the first two matrices in a three-matrix chain gives a cost of 7,500 scalar multiplications" /></a>
+      <a href="https://github.com/sofiamgarz/dynamic-programming-programming-assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/matrix-chain-dark.webp" /><img width="392" src="./assets/portfolio/matrix-chain-light.webp" alt="The dynamic programming table for a six-matrix chain, with the cells of the optimal split highlighted" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/dynamic-programming-programming-assignment">Dynamic programming for matrix chains</a></strong><br />
       Finds minimum-cost parenthesizations using dynamic programming and compares with exhaustive recursion.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/greedy-algorithms-programming-assignment"><img width="392" src="./assets/portfolio/greedy-k-center.webp" alt="Three farthest-first centers with disks covering a sample point set" /></a>
+      <a href="https://github.com/sofiamgarz/greedy-algorithms-programming-assignment"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/greedy-k-center-dark.webp" /><img width="392" src="./assets/portfolio/greedy-k-center-light.webp" alt="Three farthest-first centers covering 39 points, with the greedy radius compared with the optimum" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/greedy-algorithms-programming-assignment">Greedy algorithms for geometric k-center</a></strong><br />
       Compares farthest-first traversal with the exact geometric k-center solution and tests the approximation bound.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/Pokemon-Kohonen"><img width="392" src="./assets/portfolio/pokemon-kohonen.webp" alt="A 12 by 12 heatmap of species counts in a trained Kohonen map" /></a>
+      <a href="https://github.com/sofiamgarz/Pokemon-Kohonen"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/pokemon-kohonen-dark.webp" /><img width="392" src="./assets/portfolio/pokemon-kohonen-light.webp" alt="A 12 by 12 Kohonen map where each circle's size shows how many of 1,025 species land on that neuron" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/Pokemon-Kohonen">Pokémon Kohonen maps</a></strong><br />
       Maps 1,025 PokéAPI species by their stats, height and weight, and compares the results with K-means.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/Redes-de-Hopfield"><img width="392" src="./assets/portfolio/hopfield.webp" alt="An original digit, its noisy input and the final Hopfield network state" /></a>
+      <a href="https://github.com/sofiamgarz/Redes-de-Hopfield"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/hopfield-dark.webp" /><img width="392" src="./assets/portfolio/hopfield-light.webp" alt="An MNIST digit, its noisy input and the spurious state the Hopfield network settles on, drawn as neuron dots" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/Redes-de-Hopfield">Hopfield networks on MNIST</a></strong><br />
       Measures how a Hopfield network responds to noisy handwritten digits.<br />
       <sub>Illustration adapted from <a href="https://keras.io/api/datasets/mnist/">MNIST by Yann LeCun and Corinna Cortes</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></sub>
@@ -154,12 +154,12 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/Logica-Borrosa"><img width="392" src="./assets/portfolio/fuzzy-logic.webp" alt="Five overlapping fuzzy membership functions for investment risk tolerance" /></a>
+      <a href="https://github.com/sofiamgarz/Logica-Borrosa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/fuzzy-logic-dark.webp" /><img width="392" src="./assets/portfolio/fuzzy-logic-light.webp" alt="Five trapezoidal membership functions for risk tolerance, with an input of 5.4 reading Media 0.6 and Alta 0.4" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/Logica-Borrosa">Fuzzy logic systems</a></strong><br />
       Implements fuzzy inference for irrigation and investment strategy in MATLAB.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/algorithms-complexity-lab"><img width="392" src="./assets/portfolio/algorithms-lab.webp" alt="LRU cache throughput benchmark comparing C11 with Python" /></a>
+      <a href="https://github.com/sofiamgarz/algorithms-complexity-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/algorithms-lab-dark.webp" /><img width="392" src="./assets/portfolio/algorithms-lab-light.webp" alt="A shortest path found by Dijkstra across a 46-node weighted geometric graph" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/algorithms-complexity-lab">Algorithms and complexity lab</a></strong><br />
       Tests graph algorithms, dynamic programming and data structures, then measures how runtime scales.
     </td>
