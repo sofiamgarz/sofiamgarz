@@ -1,0 +1,53 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="wave-light" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="accent-l" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="url(#bg-light)" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <path d="M0 165 Q 112 125, 225 165 T 450 165 T 675 165 T 900 165" stroke="url(#wave-light)" stroke-width="2" fill="none">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 165 Q 112 125, 225 165 T 450 165 T 675 165 T 900 165;
+              M0 165 Q 112 195, 225 165 T 450 165 T 675 165 T 900 165;
+              M0 165 Q 112 125, 225 165 T 450 165 T 675 165 T 900 165"/>
+  </path>
+
+  <g transform="translate(765, 108)">
+    <circle r="56" stroke="#94a3b8" stroke-width="1.4" fill="rgba(2,132,199,0.06)"/>
+    <ellipse rx="56" ry="18" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.1" fill="none"/>
+    <ellipse rx="20" ry="56" stroke="#cbd5e1" stroke-width="1.1" fill="none"/>
+    <line x1="0" y1="-64" x2="0" y2="64" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="0" y1="0" x2="34" y2="-32" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="-10 0 0" to="14 0 0" dur="5s" repeatCount="indefinite" additive="sum"/>
+    </line>
+    <circle cx="34" cy="-32" r="4.5" fill="#0284c7">
+      <animateTransform attributeName="transform" type="rotate" from="-10 0 0" to="14 0 0" dur="5s" repeatCount="indefinite" additive="sum"/>
+    </circle>
+    <text x="0" y="-69" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">|0&#x27E9;</text>
+    <text x="0" y="79" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">|1&#x27E9;</text>
+  </g>
+
+  <text x="48" y="76" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">
+    Sofía Muñiz Garzón
+  </text>
+  <rect x="48" y="92" width="120" height="3.5" rx="2" fill="url(#accent-l)"/>
+  <text x="48" y="124" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="500">
+    Mathematical Engineering · Quantitative Finance · Quantum Computing
+  </text>
+  <text x="48" y="150" fill="#475569" font-family="ui-monospace, SFMono-Regular, monospace" font-size="13">
+    Founder @ Simple Qubits  |  Researcher @ Brain Tumor Lab  |  Madrid &lt;-&gt; Japan
+  </text>
+</svg>
