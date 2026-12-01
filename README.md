@@ -61,17 +61,110 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 
 ### Engineering & Quantitative Portfolio
 
-| Project | What it does |
-| --- | --- |
-| [SaaS M&A and leverage simulator](https://github.com/sofiamgarz/saas-ma-leverage-simulator) | Models subscriber retention, debt repayment and covenant risk across 500 simulated acquisition scenarios. Built with Python, FastAPI and React. |
-| [Limit order book and options pricer](https://github.com/sofiamgarz/lob-options-pricer) | Matches orders by price and time priority in C11. Python bindings expose Black–Scholes, American binomial-tree and Monte Carlo pricing. |
-| [QAOA portfolio optimization](https://github.com/sofiamgarz/qaoa-portfolio-optimization) | Compares Qiskit circuits with exact and classical portfolio solvers on synthetic returns. Reports solution quality, circuit depth and runtime. |
-| [Financial PDE and SDE solvers](https://github.com/sofiamgarz/sde-financial-pde-solver) | Prices European and American options and checks numerical convergence against analytical results. Includes a C11 tridiagonal solver and a MATLAB reference. |
-| [Financial news sentiment pipeline](https://github.com/sofiamgarz/fin-nlp-ml-pipeline) | Trains a sentiment model on synthetic headlines and evaluates a trading signal with walk-forward validation and transaction costs. |
-| [Simple Qubits Bloch sphere lab](https://github.com/sofiamgarz/simple-qubits-bloch-lab) | Lets you build circuits of up to four qubits and see how entanglement changes each qubit’s Bloch vector, purity and entropy. |
-| [Kalman pairs-trading backtester](https://github.com/sofiamgarz/stat-arb-kalman-backtester) | Compares a fixed hedge ratio with an online Kalman estimate during a simulated regime shift. Includes a Python and R cross-check. |
-| [Ising and simulated annealing optimizer](https://github.com/sofiamgarz/ising-annealing-optimizer) | Estimates the 2D Ising phase transition and compares cooling schedules for Max-Cut and number partitioning in C11 and Python. |
-| [Algorithms and complexity lab](https://github.com/sofiamgarz/algorithms-complexity-lab) | Tests graph algorithms, dynamic programming and data structures against reference implementations, then measures how runtime scales. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator"><img width="392" src="./assets/portfolio/saas-leverage.webp" alt="Median net leverage and the 10th to 90th percentile range by quarter" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator">SaaS M&amp;A and leverage simulator</a></strong><br />
+      Models subscriber retention, debt repayment and covenant risk across 500 simulated acquisitions.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/lob-options-pricer"><img width="392" src="./assets/portfolio/order-book.webp" alt="Batch Black–Scholes pricing benchmark comparing C11 with Python" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/lob-options-pricer">Limit order book and options pricer</a></strong><br />
+      Matches orders by price and time priority in C11 and exposes options pricing through Python bindings.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/qaoa-portfolio-optimization"><img width="392" src="./assets/portfolio/qaoa.webp" alt="CNOT gate counts for one- and two-layer circuits at four to ten qubits" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/qaoa-portfolio-optimization">QAOA portfolio optimization</a></strong><br />
+      Benchmarks Qiskit circuits against classical portfolio solvers on synthetic returns.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/simple-qubits-bloch-lab"><img width="392" src="./assets/portfolio/bloch-sphere.webp" alt="A pure-state Bloch vector reaches the sphere while a qubit in a Bell pair sits at the center" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/simple-qubits-bloch-lab">Simple Qubits Bloch sphere lab</a></strong><br />
+      Build circuits of up to four qubits and inspect entanglement through Bloch vectors, purity and entropy.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/sde-financial-pde-solver"><img width="392" src="./assets/portfolio/financial-pde.webp" alt="Crank–Nicolson pricing error decreases with finer grid resolution" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/sde-financial-pde-solver">Financial PDE and SDE solvers</a></strong><br />
+      Prices European and American options and checks numerical convergence against analytical results.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/stat-arb-kalman-backtester"><img width="392" src="./assets/portfolio/kalman.webp" alt="Simulated drawdown is 32.73% for static OLS and 10.43% for the online Kalman filter" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/stat-arb-kalman-backtester">Kalman pairs-trading backtester</a></strong><br />
+      Compares a fixed hedge ratio with an online Kalman estimate during a simulated regime shift.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/fin-nlp-ml-pipeline"><img width="392" src="./assets/portfolio/financial-nlp.webp" alt="Pipeline from synthetic headlines through a TF–IDF model to a walk-forward backtest" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/fin-nlp-ml-pipeline">Financial news sentiment pipeline</a></strong><br />
+      Trains a sentiment model on synthetic headlines and evaluates a trading signal with transaction costs.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/ising-annealing-optimizer"><img width="392" src="./assets/portfolio/ising.webp" alt="Simulated specific heat peaks near the theoretical critical temperature" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/ising-annealing-optimizer">Ising and simulated annealing optimizer</a></strong><br />
+      Estimates the 2D Ising phase transition and compares cooling schedules for Max-Cut and number partitioning.
+    </td>
+  </tr>
+</table>
+
+#### Algorithms & University Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/Proyecto-Final-BiciMAD"><img width="392" src="./assets/portfolio/bicimad.webp" alt="Observed hourly biciMAD trips and neural network predictions during a held-out week" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/Proyecto-Final-BiciMAD">biciMAD demand forecasting</a></strong><br />
+      Forecasts hourly bike-share trips using EMT Madrid’s 2022 data and compares an MLP, Ridge regression and historical baselines.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/Proyecto-Integrador-I"><img width="392" src="./assets/portfolio/integrador.webp" alt="Notebook charts showing PCA explained variance and the K-means elbow curve" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/Proyecto-Integrador-I">Proyecto Integrador I</a></strong><br />
+      Explores socioeconomic data with principal component analysis and K-means in Python and MATLAB.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/dynamic-programming-programming-assignment"><img width="392" src="./assets/portfolio/matrix-chain.webp" alt="Grouping the first two matrices in a three-matrix chain gives a cost of 7,500 scalar multiplications" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/dynamic-programming-programming-assignment">Dynamic programming for matrix chains</a></strong><br />
+      Finds minimum-cost parenthesizations using dynamic programming and compares with exhaustive recursion.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/greedy-algorithms-programming-assignment"><img width="392" src="./assets/portfolio/greedy-k-center.webp" alt="Three farthest-first centers with disks covering a sample point set" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/greedy-algorithms-programming-assignment">Greedy algorithms for geometric k-center</a></strong><br />
+      Compares farthest-first traversal with the exact geometric k-center solution and tests the approximation bound.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/Pokemon-Kohonen"><img width="392" src="./assets/portfolio/pokemon-kohonen.webp" alt="A 12 by 12 heatmap of species counts in a trained Kohonen map" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/Pokemon-Kohonen">Pokémon Kohonen maps</a></strong><br />
+      Maps 1,025 PokéAPI species by their stats, height and weight, and compares the results with K-means.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/Redes-de-Hopfield"><img width="392" src="./assets/portfolio/hopfield.webp" alt="An original digit, its noisy input and the final Hopfield network state" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/Redes-de-Hopfield">Hopfield networks on MNIST</a></strong><br />
+      Measures how a Hopfield network responds to noisy handwritten digits.<br />
+      <sub>Illustration adapted from <a href="https://keras.io/api/datasets/mnist/">MNIST by Yann LeCun and Corinna Cortes</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/Logica-Borrosa"><img width="392" src="./assets/portfolio/fuzzy-logic.webp" alt="Five overlapping fuzzy membership functions for investment risk tolerance" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/Logica-Borrosa">Fuzzy logic systems</a></strong><br />
+      Implements fuzzy inference for irrigation and investment strategy in MATLAB.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/algorithms-complexity-lab"><img width="392" src="./assets/portfolio/algorithms-lab.webp" alt="LRU cache throughput benchmark comparing C11 with Python" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/algorithms-complexity-lab">Algorithms and complexity lab</a></strong><br />
+      Tests graph algorithms, dynamic programming and data structures, then measures how runtime scales.
+    </td>
+  </tr>
+</table>
 
 ---
 
