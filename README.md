@@ -30,7 +30,7 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 - **Founder of [Simple Qubits](https://simplequbits.com)** — building courses, visual tools, and multimedia content that make quantum computing intuitive.
 - **Assistant Researcher @ Brain Tumor Lab** *(Fundación Vithas · UFV)* — developing CNN cytodiagnosis pipelines and quantum single-cell classification models.
 - **Former Ambassador @ Inspirit AI** *(Stanford / MIT / Harvard)* — co-designed applied AI curricula (NLP for finance, portfolio optimization, computer vision) and negotiated school partnerships.
-- **Global Perspective** — I spent five years living in Japan and travelling around the world. I’m fluent in **Spanish** and **English** (certified C2) and proficient in **French** and **Japanese**.
+- **Global Perspective** — Spent five years living in Japan and travelling around the world. Fluent in **Spanish** and **English** (certified C2) and proficient in **French** and **Japanese**.
 
 ---
 
