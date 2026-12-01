@@ -27,10 +27,10 @@
 
 I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad Francisco de Vitoria) student turning quantitative theory into clean, tested software across **quantitative finance**, **machine learning**, and **quantum algorithms**.
 
-- **Founder & CEO @ [Simple Qubits](https://simplequbits.com)** — building courses, visual tools, and multimedia content that make quantum computing intuitive.
+- **Founder of [Simple Qubits](https://simplequbits.com)** — building courses, visual tools, and multimedia content that make quantum computing intuitive.
 - **Assistant Researcher @ Brain Tumor Lab** *(Fundación Vithas · UFV)* — developing CNN cytodiagnosis pipelines and quantum single-cell classification models.
 - **Former Ambassador @ Inspirit AI** *(Stanford / MIT / Harvard)* — co-designed applied AI curricula (NLP for finance, portfolio optimization, computer vision) and negotiated school partnerships.
-- **Global Perspective** — spent 5 years living in Japan; fluent in **Spanish**, **English**, **French**, and **Japanese**.
+- **Global Perspective** — I spent five years living in Japan and travelling around the world. I’m fluent in **Spanish** and **English** (certified C2) and proficient in **French** and **Japanese**.
 
 ---
 
@@ -38,13 +38,15 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,r,ts,react,astro,fastapi,docker,git,githubactions,matlab,vscode&perline=6" alt="Core Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=python,c,r,matlab,html,css,ts,react,angular,astro,fastapi,docker,git,githubactions&perline=7" alt="Python, C, R, MATLAB, HTML, CSS, TypeScript, React, Angular, Astro, FastAPI, Docker, Git, and GitHub Actions" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Mathematica-DD1100?style=flat-square&logo=wolframmathematica&logoColor=white" alt="Mathematica" />
+  <img src="https://img.shields.io/badge/SQL-31648C?style=flat-square" alt="SQL" />
   <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white" alt="Qiskit" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
