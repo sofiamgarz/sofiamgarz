@@ -16,7 +16,7 @@
   <a href="mailto:sofiamg0614@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Madrid_·_Japan-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
+  <img src="https://img.shields.io/badge/Madrid-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
 </div>
 
 ---
