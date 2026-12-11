@@ -25,12 +25,12 @@
 
 ### About Me
 
-I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad Francisco de Vitoria) student turning quantitative theory into clean, tested software across **quantitative finance**, **machine learning**, and **quantum algorithms**.
+I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad Francisco de Vitoria) undergraduate focused on investigating what drives product and business outcomes, testing claims rigorously with data, and shipping clear, working software across **product & unit economics**, **experimentation**, **machine learning**, and **quantum systems**.
 
-- **Founder of [Simple Qubits](https://simplequbits.com)** — building courses, visual tools, and multimedia content that make quantum computing intuitive.
-- **Assistant Researcher @ Brain Tumor Lab** *(Fundación Vithas · UFV)* — developing CNN cytodiagnosis pipelines and quantum single-cell classification models.
-- **Former Ambassador @ Inspirit AI** *(Stanford / MIT / Harvard)* — co-designed applied AI curricula (NLP for finance, portfolio optimization, computer vision) and negotiated school partnerships.
-- **Global Perspective** — Spent five years living in Japan and travelling around the world. Fluent in **Spanish** and **English** (certified C2) and proficient in **French** and **Japanese**.
+- **Assistant Researcher @ Brain Tumor Lab** *(Fundación Vithas · UFV)* — translating CNN cytodiagnosis pipelines and quantum single-cell models into experimental priorities alongside biologists and clinicians.
+- **Founder of [Simple Qubits](https://simplequbits.com)** *(early stage)* — building an independent educational platform explaining quantum computing through web articles, visual tools, and multimedia content.
+- **Former Ambassador @ Inspirit AI** *(Stanford / MIT / Harvard)* — drove student and school adoption, negotiated financial and onboarding agreements, and co-scoped applied AI projects (NLP for finance, portfolio optimization, computer vision).
+- **Global Perspective** — Spent five years living in Japan. Fluent in **Spanish** and **English** (Native), with professional proficiency in **French** and **Japanese**.
 
 ---
 
@@ -38,7 +38,7 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,r,matlab,html,css,ts,react,angular,astro,fastapi,docker,git,githubactions&perline=7" alt="Python, C, R, MATLAB, HTML, CSS, TypeScript, React, Angular, Astro, FastAPI, Docker, Git, and GitHub Actions" />
+    <img src="https://skillicons.dev/icons?i=python,rust,c,r,matlab,html,css,ts,react,angular,astro,fastapi,docker,git,githubactions&perline=8" alt="Python, Rust, C, R, MATLAB, HTML, CSS, TypeScript, React, Angular, Astro, FastAPI, Docker, Git, and GitHub Actions" />
   </a>
 </div>
 
@@ -46,7 +46,8 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 
 <div align="center">
   <img src="https://img.shields.io/badge/Mathematica-DD1100?style=flat-square&logo=wolframmathematica&logoColor=white" alt="Mathematica" />
-  <img src="https://img.shields.io/badge/SQL-31648C?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-31648C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SEC_EDGAR_%2F_XBRL-111827?style=flat-square" alt="SEC EDGAR / XBRL" />
   <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white" alt="Qiskit" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
@@ -59,14 +60,55 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 
 ---
 
-### Engineering & Quantitative Portfolio
+### Selected Projects: Product, Unit Economics & Quantitative Systems
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/acquisition-teardown"><img width="392" src="./assets/portfolio/acquisition-teardown.svg" alt="Enterprise value bridge for Eventbrite showing $599.4M true cost vs $500M headline once creator payables are counted" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/acquisition-teardown">Acquisition teardown (SEC 10-K)</a></strong><br />
+      Rebuilds Vimeo, Brightcove, and Eventbrite financials directly from SEC EDGAR XBRL filings, models turnaround payback/IRR, and screens ~3,800 US-listed software companies (61 tests, CI).
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/subscription-growth-lab"><img width="392" src="./assets/portfolio/subscription-growth-lab.svg" alt="Shifted Beta-Geometric vs Weibull vs Geometric retention curves and 24-month channel CAC payback" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/subscription-growth-lab">Subscription growth &amp; experimentation lab</a></strong><br />
+      Models consumer subscription unit economics (sBG/Weibull retention, pricing elasticity) and builds SRM guardrails, CUPED (-46.9% variance, 1.88x speedup), and O'Brien-Fleming sequential tests (18 tests, CI).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/saas-leverage-dark.webp" /><img width="392" src="./assets/portfolio/saas-leverage-light.webp" alt="Five hundred simulated net debt to EBITDA paths over 20 quarters, with the 12 that breach a covenant highlighted" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/saas-ma-leverage-simulator">SaaS M&amp;A and leverage simulator</a></strong><br />
-      Models subscriber retention, debt repayment and covenant risk across 500 simulated acquisitions.
+      Models subscriber retention cohorts, post-deal price/cost levers, and Term Loan B covenant risk across 500 Monte Carlo paths with a FastAPI + React dashboard.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/quantum-ml-benchmark"><img width="392" src="./assets/portfolio/quantum-ml-benchmark.svg" alt="15-fold nested cross-validation benchmark comparing quantum kernels and variational classifiers against classical SVMs" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/quantum-ml-benchmark">Quantum vs. classical ML benchmark</a></strong><br />
+      Evaluates quantum kernels and variational classifiers under identical nested CV across 15 folds with Nadeau–Bengio corrected t-tests, showing no edge over RBF SVM on real medical data (p = 0.13).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/rust-quantum-simulator"><img width="392" src="./assets/portfolio/rust-quantum-simulator.svg" alt="State-vector execution time benchmark comparing safe Rust simulator against Qiskit Aer up to 24 qubits" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/rust-quantum-simulator">Quantum circuit simulator in Rust</a></strong><br />
+      Multithreaded state-vector and CHP stabilizer simulator with a hand-written OpenQASM 2.0 parser in safe Rust; verified across 85 circuits vs. Qiskit Aer to 5.8e-15 max infidelity.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/post-quantum-lab"><img width="392" src="./assets/portfolio/post-quantum-lab.svg" alt="Live TLS post-quantum key exchange adoption across 105 major reachable sites" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/post-quantum-lab">Post-quantum cryptography lab</a></strong><br />
+      From-scratch NIST ML-KEM (FIPS 203) passing 240/240 test vectors with OpenSSL 3.6 interop, an LLL lattice attack on toy LWE, Shor's algorithm, and a live TLS PQ scanner (77% hybrid adoption).
+    </td>
+  </tr>
+</table>
+
+#### Quantitative Finance & Quantum Computing
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sofiamgarz/quantum-option-pricing"><img width="392" src="./assets/portfolio/quantum-option-pricing.svg" alt="Amplitude estimation error convergence slope (-1.0) vs classical Monte Carlo (-0.5) across oracle queries" /></a>
+      <br /><strong><a href="https://github.com/sofiamgarz/quantum-option-pricing">Quantum option pricing with amplitude estimation</a></strong><br />
+      Benchmarks canonical, MLE, and iterative QAE across 21 strikes (35–45x fewer oracle calls than Monte Carlo) with density-matrix noise modeling and noise-aware MLE recovery.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sofiamgarz/lob-options-pricer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/order-book-dark.webp" /><img width="392" src="./assets/portfolio/order-book-light.webp" alt="Cumulative bid and ask depth after 3,000 benchmark orders, with a 41-tick spread between them" /></picture></a>
@@ -169,17 +211,17 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 ---
 
 <details>
-  <summary><b>Education, Honors & Certifications</b></summary>
+  <summary><b>Education, Honors &amp; Certifications</b></summary>
   <br />
 
-  - **BSc in Mathematical Engineering** — Universidad Francisco de Vitoria *(2024–2028)* · *First Class Honors (Matrícula de Honor)* in Calculus I, Programming I, Logic & Critical Thinking, Integrative Project I.
-  - **Associate Degree in Quantum Computing & its Applications** — IBM & UFV *(2024–2028)*.
-  - **MIT xPRO Certifications (2025)** — *Quantum Computing Fundamentals* & *Quantum Computing Algorithms for Cybersecurity, Chemistry, and Optimization*.
-  - **International Baccalaureate (HL Math, HL Physics)** & **High School Diploma** — *Matrícula de Honor (10/10 across all subjects)* · Debate League Semi-Finals Winner.
+  - **BSc in Mathematical Engineering** — Universidad Francisco de Vitoria *(2024–2028)* · *First Class Honors (Matrícula de Honor)* in Calculus I, Programming I, Logic &amp; Critical Thinking, Integrative Project I.
+  - **Associate Degree in Quantum Computing &amp; its Applications** — IBM &amp; UFV *(2024–2028)*.
+  - **MIT xPRO Certifications (2025)** — *Quantum Computing Fundamentals* &amp; *Quantum Computing Algorithms for Cybersecurity, Chemistry, and Optimization*.
+  - **International Baccalaureate (HL Math, HL Physics)** &amp; **High School Diploma** — *Matrícula de Honor (10/10 across all subjects)* · Debate League Semi-Finals Winner.
 </details>
 
 <details>
-  <summary><b>Public Talks & Publications</b></summary>
+  <summary><b>Public Talks &amp; Publications</b></summary>
   <br />
 
   - *"Análisis de la relación entre datos con Algoritmia. Las matemáticas que hacen posible el 'Data Science'"* — Universidad Francisco de Vitoria (May 2025).
