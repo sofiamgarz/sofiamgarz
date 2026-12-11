@@ -65,12 +65,12 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/acquisition-teardown"><img width="392" src="./assets/portfolio/acquisition-teardown.svg" alt="Enterprise value bridge for Eventbrite showing $599.4M true cost vs $500M headline once creator payables are counted" /></a>
+      <a href="https://github.com/sofiamgarz/acquisition-teardown"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/acquisition-teardown-dark.svg" /><img width="392" src="./assets/portfolio/acquisition-teardown-light.svg" alt="Enterprise value bridge for Eventbrite showing $599.4M true cost vs $500M headline once creator payables are counted" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/acquisition-teardown">Acquisition teardown (SEC 10-K)</a></strong><br />
       Rebuilds Vimeo, Brightcove, and Eventbrite financials directly from SEC EDGAR XBRL filings, models turnaround payback/IRR, and screens ~3,800 US-listed software companies (61 tests, CI).
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/subscription-growth-lab"><img width="392" src="./assets/portfolio/subscription-growth-lab.svg" alt="Shifted Beta-Geometric vs Weibull vs Geometric retention curves and 24-month channel CAC payback" /></a>
+      <a href="https://github.com/sofiamgarz/subscription-growth-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/subscription-growth-lab-dark.svg" /><img width="392" src="./assets/portfolio/subscription-growth-lab-light.svg" alt="Shifted Beta-Geometric vs Weibull vs Geometric retention curves and 24-month channel CAC payback" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/subscription-growth-lab">Subscription growth &amp; experimentation lab</a></strong><br />
       Models consumer subscription unit economics (sBG/Weibull retention, pricing elasticity) and builds SRM guardrails, CUPED (-46.9% variance, 1.88x speedup), and O'Brien-Fleming sequential tests (18 tests, CI).
     </td>
@@ -82,19 +82,19 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
       Models subscriber retention cohorts, post-deal price/cost levers, and Term Loan B covenant risk across 500 Monte Carlo paths with a FastAPI + React dashboard.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/quantum-ml-benchmark"><img width="392" src="./assets/portfolio/quantum-ml-benchmark.svg" alt="15-fold nested cross-validation benchmark comparing quantum kernels and variational classifiers against classical SVMs" /></a>
+      <a href="https://github.com/sofiamgarz/quantum-ml-benchmark"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/quantum-ml-benchmark-dark.svg" /><img width="392" src="./assets/portfolio/quantum-ml-benchmark-light.svg" alt="Kernel values concentrate exponentially as the qubit count grows, unless the kernel bandwidth is tuned" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/quantum-ml-benchmark">Quantum vs. classical ML benchmark</a></strong><br />
       Evaluates quantum kernels and variational classifiers under identical nested CV across 15 folds with Nadeau–Bengio corrected t-tests, showing no edge over RBF SVM on real medical data (p = 0.13).
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/rust-quantum-simulator"><img width="392" src="./assets/portfolio/rust-quantum-simulator.svg" alt="State-vector execution time benchmark comparing safe Rust simulator against Qiskit Aer up to 24 qubits" /></a>
+      <a href="https://github.com/sofiamgarz/rust-quantum-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/rust-quantum-simulator-dark.svg" /><img width="392" src="./assets/portfolio/rust-quantum-simulator-light.svg" alt="State-vector execution time benchmark comparing safe Rust simulator against Qiskit Aer up to 24 qubits" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/rust-quantum-simulator">Quantum circuit simulator in Rust</a></strong><br />
       Multithreaded state-vector and CHP stabilizer simulator with a hand-written OpenQASM 2.0 parser in safe Rust; verified across 85 circuits vs. Qiskit Aer to 5.8e-15 max infidelity.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/post-quantum-lab"><img width="392" src="./assets/portfolio/post-quantum-lab.svg" alt="Live TLS post-quantum key exchange adoption across 105 major reachable sites" /></a>
+      <a href="https://github.com/sofiamgarz/post-quantum-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/post-quantum-lab-dark.svg" /><img width="392" src="./assets/portfolio/post-quantum-lab-light.svg" alt="Live TLS post-quantum key exchange adoption across 105 major reachable sites" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/post-quantum-lab">Post-quantum cryptography lab</a></strong><br />
       From-scratch NIST ML-KEM (FIPS 203) passing 240/240 test vectors with OpenSSL 3.6 interop, an LLL lattice attack on toy LWE, Shor's algorithm, and a live TLS PQ scanner (77% hybrid adoption).
     </td>
@@ -106,7 +106,7 @@ I’m a **Mathematical Engineering** & **Quantum Computing** (IBM · Universidad
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sofiamgarz/quantum-option-pricing"><img width="392" src="./assets/portfolio/quantum-option-pricing.svg" alt="Amplitude estimation error convergence slope (-1.0) vs classical Monte Carlo (-0.5) across oracle queries" /></a>
+      <a href="https://github.com/sofiamgarz/quantum-option-pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio/quantum-option-pricing-dark.svg" /><img width="392" src="./assets/portfolio/quantum-option-pricing-light.svg" alt="Amplitude estimation error convergence slope (-1.0) vs classical Monte Carlo (-0.5) across oracle queries" /></picture></a>
       <br /><strong><a href="https://github.com/sofiamgarz/quantum-option-pricing">Quantum option pricing with amplitude estimation</a></strong><br />
       Benchmarks canonical, MLE, and iterative QAE across 21 strikes (35–45x fewer oracle calls than Monte Carlo) with density-matrix noise modeling and noise-aware MLE recovery.
     </td>
