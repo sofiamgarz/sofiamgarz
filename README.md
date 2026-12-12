@@ -10,6 +10,9 @@
   <a href="https://www.linkedin.com/in/sof%C3%ADa-mu%C3%B1iz-garz%C3%B3n/">
     <img src="./assets/linkedin.png" width="26" height="26" alt="LinkedIn" />
   </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://sofiamgarz.github.io">
+    <img src="./assets/favicon.svg" width="30" height="30" alt="Portfolio website" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://simplequbits.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/simple-qubits-mark-dark.svg" />
